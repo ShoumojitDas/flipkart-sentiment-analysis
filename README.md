@@ -28,6 +28,3 @@ The dataset consists of customer reviews from three product categories:
 - NLTK
 - Streamlit
 - AWS EC2
-
-## Live App
-[Add AWS deployment link here]
